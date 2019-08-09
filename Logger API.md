@@ -74,7 +74,8 @@ getLogger で取得したlogger のインスタンスは以下のメソッドを
 |getLogger|null|引数 FQDN がない|error ログを出力し、logger のインスタンス null を返却する。ログを出力することはできない|
 |setLogLevel|-|引数 logLevel がない、または 1 ～ 7 の数値や英語名でない|debug ログでエラーを出力するが、デフォルト 3 が指定されたとみなして処理を続行する|
 |setMaxStringLength|-|引数 maxStringLength がない、または 0 以上の整数でない|debug ログでエラーを出力するが、デフォルト 1024 が指定されたとみなして処理を続行する|
-|attachUploader|-|引数 resourceNodeがない、または LogUploader のサービスが見つからないか複数ある|errorログを出力し、LoggerException を投げる。処理は続行されない|
+|attachUploader|-|引数 resourceNodeがない、または LogUploader のサービスが複数ある|errorログを出力し、LoggerException を投げる。処理は続行されない|
+|attachUploader|false|LogUploader のサービスが見つからない|warn ログでエラーを出力するが処理は続行（アップロードは無し）する|
 |critical 他|-|引数 code がない、または 0 以上の整数でない|debug ログでエラーを出力。該当ログは出力されない|
 |〃|-|引数 message がない、または文字列が指定されていない|debug ログでエラーを出力。該当ログは出力されない|
 |〃|-|引数 inserts が配列でない、または各要素が文字列でない|debug ログでエラーを出力するが処理は続行する。テキストログには、"\_\_Invalid_String\_\_" が埋め込まれる。ログがアップロードされる場合は、ログ収集サーバ側でも warnログを出力し、DB 格納値は null となる|
