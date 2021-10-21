@@ -40,8 +40,8 @@ Logger の属性が登録されるテーブルで以下の項目からなる。
 |---|---|---|---|
 |接続ID|session_id|char(8)|接続ごとに Logger API が付与する6バイトの乱数をbase64エンコードしたもの|
 |開始日時|start_time|TIMESTAMP|最初の事象が発生した日時|
-|併合数|merge_count|INTEGER|事象が発生した回数（併合されていなければ1)|
-|終了日時|end_time|TIMESTAMP|最後の事象が発生した日時（併合されていなければ開始日時と同じ値)|
+|集約数|merge_count|INTEGER|事象が発生した回数（集約されていなければ1)|
+|終了日時|end_time|TIMESTAMP|最後の事象が発生した日時（集約されていなければ開始日時と同じ値)|
 |FQDN|fqdn|varchar(63)|メッセージの名前空間を示すFQDN|
 |コード|code|INTEGER|名前空間内で一意となるメッセージのコード番号|
 |レベル|level|INTEGER|ログのレベル|
