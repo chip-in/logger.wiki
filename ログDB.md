@@ -57,4 +57,5 @@ Logger の属性が登録されるテーブルで以下の項目からなる。
 |整数2|integer2|INTEGER|整数型の引数の中で2個目に現れた引数|
 |整数3|integer3|INTEGER|整数型の引数の中で3個目に現れた引数|
 |整数4|integer4|INTEGER|整数型の引数の中で4個目に現れた引数|
+|メッセージ|message|TEXT|引数埋め込み済みメッセージ<br>サポートバージョン：ログ収集サーバ chipin/log-aggregate-server:0.1.1(-rc.0)　～|
 
